@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Naeem Khan & Son | Bismillah Fruit Company | Pakistan's Finest Mangoes</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Fredoka+One&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --green: #2E7D32;
+  --green-dark: #1B5E20;
+  --green-light: #43A047;
+  --orange: #E65100;
+  --orange-light: #FF6D00;
+  --yellow: #FDD835;
+  --yellow-light: #FFF9C4;
+  --red-dark: #6A1B1B;
+  --cream: #FFFDE7;
+  --white: #FFFFFF;
+  --text: #1A1A1A;
+  --text-mid: #444;
+}
+* { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
+body { font-family:'Nunito',sans-serif; background:var(--cream); color:var(--text); overflow-x:hidden; }
+.fredoka { font-family:'Fredoka One',cursive; }
+a { text-decoration:none; color:inherit; }
+
+/* ===== TOP UTILITY BAR ===== */
+.top-bar {
+  background: var(--green-dark);
+  color:#fff;
+  font-size:0.75rem;
+  font-weight:700;
+  letter-spacing:0.1em;
+  text-align:center;
+  padding:8px 20px;
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  flex-wrap:wrap;
+}
+.top-bar a { color:#FDD835; }
+
+/* ===== NAV ===== */
+nav {
+  background:#fff;
+  position:sticky;
+  top:0;
+  z-index:200;
+  box-shadow:0 2px 12px rgba(0,0,0,0.1);
+  padding:0 30px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  height:70px;
+}
+.nav-logo { display:flex; align-items:center; gap:10px; }
+.nav-logo-icon {
+  width:46px; height:46px;
+  background: radial-gradient(circle at 40% 35%, #FDD835, #E65100);
+  border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  font-size:1.5rem;
+}
+.nav-logo-text { font-family:'Great Vibes',cursive; font-size:1.8rem; color:var(--orange); line-height:1; }
+.nav-logo-text span { display:block; font-size:0.6rem; font-family:'Nunito',sans-serif; font-weight:800; color:var(--green); letter-spacing:0.1em; text-transform:uppercase; }
+.nav-links-wrap { display:flex; align-items:center; gap:8px; }
+.nav-link {
+  font-weight:800; font-size:0.82rem; letter-spacing:0.06em;
+  text-transform:uppercase; color:var(--text-mid);
+  padding:8px 14px; border-radius:8px; transition:all 0.2s;
+}
+.nav-link:hover { background:var(--yellow-light); color:var(--green-dark); }
+.nav-btn {
+  background:var(--orange); color:#fff; font-weight:800; font-size:0.82rem;
+  padding:10px 22px; border-radius:50px; letter-spacing:0.06em;
+  text-transform:uppercase; transition:all 0.25s;
+  box-shadow:0 4px 14px rgba(230,81,0,0.35);
+}
+.nav-btn:hover { background:var(--green); transform:translateY(-2px); }
+.hamburger { display:none; flex-direction:column; gap:5px; cursor:pointer; padding:5px; }
+.hamburger span { width:26px; height:3px; background:var(--green-dark); border-radius:4px; transition:all 0.3s; }
+
+/* Mobile Menu */
+.mobile-menu {
+  display:none; position:fixed; inset:0;
+  background:var(--green-dark); z-index:500;
+  flex-direction:column; align-items:center; justify-content:center; gap:30px;
+}
+.mobile-menu.open { display:flex; }
+.mobile-menu a { font-family:'Fredoka One',cursive; font-size:2rem; color:#fff; }
+.mobile-menu a:hover { color:var(--yellow); }
+.mobile-close { position:absolute; top:24px; right:28px; color:#fff; font-size:2rem; cursor:pointer; font-weight:900; }
+
+/* ===== HERO ===== */
+#home {
+  background: linear-gradient(180deg, #FDD835 0%, #FFF9C4 60%, #FFFDE7 100%);
+  position:relative; overflow:hidden;
+  min-height:90vh;
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  text-align:center; padding:60px 24px 0;
+}
+.hero-badge {
+  display:inline-flex; align-items:center; gap:8px;
+  background:rgba(255,255,255,0.85); border:2px solid var(--green);
+  border-radius:50px; padding:8px 22px; font-size:0.78rem; font-weight:800;
+  letter-spacing:0.12em; text-transform:uppercase; color:var(--green-dark); margin-bottom:24px;
+}
+.hero-dot { width:9px; height:9px; background:var(--green); border-radius:50%; animation:blink 1.6s infinite; }
+@keyframes blink { 0%,100%{opacity:1;} 50%{opacity:0.2;} }
+.hero-title { font-family:'Fredoka One',cursive; font-size:clamp(2.2rem,8vw,5.5rem); color:var(--green-dark); line-height:1.05; margin-bottom:10px; }
+.hero-title .orange { color:var(--orange); }
+.hero-sub-title { font-family:'Fredoka One',cursive; font-size:clamp(1.1rem,4vw,2rem); color:var(--orange); margin-bottom:20px; }
+.hero-desc { font-size:1rem; color:#555; max-width:560px; margin:0 auto 36px; line-height:1.7; font-weight:600; }
+.hero-btns { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; margin-bottom:40px; }
+.btn-green {
+  background:var(--green); color:#fff; padding:14px 34px; border-radius:50px;
+  font-weight:800; font-size:0.88rem; letter-spacing:0.08em; text-transform:uppercase;
+  box-shadow:0 6px 20px rgba(46,125,50,0.35); transition:all 0.25s;
+}
+.btn-green:hover { background:var(--green-dark); transform:translateY(-3px); }
+.btn-outline {
+  background:transparent; color:var(--green-dark); padding:14px 34px; border-radius:50px;
+  font-weight:800; font-size:0.88rem; letter-spacing:0.08em; text-transform:uppercase;
+  border:2.5px solid var(--green-dark); transition:all 0.25s;
+}
+.btn-outline:hover { background:var(--green-dark); color:#fff; }
+.hero-mango-img {
+  max-width:520px; width:90%;
+  filter:drop-shadow(0 20px 40px rgba(0,0,0,0.15));
+  animation:floatUp 5s ease-in-out infinite;
+  position:relative; z-index:2;
+  border-radius:24px;
+}
+@keyframes floatUp { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-14px);} }
+
+/* Stats bar */
+.stats-bar {
+  background:var(--green-dark); color:#fff;
+  display:flex; justify-content:center; gap:0; flex-wrap:wrap;
+}
+.stat-item { padding:28px 40px; text-align:center; border-right:1px solid rgba(255,255,255,0.15); flex:1; min-width:140px; }
+.stat-item:last-child { border-right:none; }
+.stat-num { font-family:'Fredoka One',cursive; font-size:2.4rem; color:var(--yellow); line-height:1; }
+.stat-label { font-size:0.75rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; opacity:0.75; margin-top:4px; }
+
+/* ===== MARQUEE ===== */
+.marquee-wrap { background:var(--orange); padding:15px 0; overflow:hidden; white-space:nowrap; }
+.marquee-inner {
+  display:inline-block; animation:marquee 20s linear infinite;
+  font-family:'Fredoka One',cursive; font-size:1.05rem; color:#fff; letter-spacing:0.05em;
+}
+.marquee-inner .dot { color:var(--yellow); margin:0 16px; }
+@keyframes marquee { from{transform:translateX(0);} to{transform:translateX(-50%);} }
+
+/* ===== SECTION SHARED ===== */
+.section { padding:80px 24px; }
+.section-inner { max-width:1100px; margin:0 auto; }
+.eyebrow {
+  display:inline-flex; align-items:center; gap:10px;
+  font-size:0.75rem; font-weight:800; letter-spacing:0.2em;
+  text-transform:uppercase; color:var(--orange); margin-bottom:14px;
+}
+.eyebrow::before { content:''; width:28px; height:2px; background:var(--orange); }
+.sec-title { font-family:'Fredoka One',cursive; font-size:clamp(2rem,5vw,3.2rem); color:var(--green-dark); line-height:1.1; margin-bottom:12px; }
+.sec-title .orange { color:var(--orange); }
+.sec-desc { font-size:1rem; color:#666; max-width:580px; line-height:1.7; font-weight:600; margin-bottom:50px; }
+
+/* ===== MANGO GRID — REAL PHOTOS ===== */
+#mangoes { background:var(--yellow-light); }
+
+.mango-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fill, minmax(280px, 1fr));
+  gap:28px;
+}
+
+/* Card */
+.mango-card {
+  background:#fff;
+  border-radius:28px;
+  overflow:hidden;
+  box-shadow:0 6px 28px rgba(0,0,0,0.09);
+  transition:all 0.4s cubic-bezier(0.23,1,0.32,1);
+  cursor:pointer;
+  position:relative;
+  border:3px solid transparent;
+}
+.mango-card:hover {
+  transform:translateY(-12px);
+  box-shadow:0 28px 60px rgba(46,125,50,0.22);
+  border-color:var(--yellow);
+}
+
+/* ===== IMAGE CONTAINER — HIGHLIGHTED ===== */
+.mango-card-img {
+  position:relative;
+  height:220px;
+  overflow:hidden;
+  /* Gradient border highlight effect */
+  background: linear-gradient(135deg, var(--yellow) 0%, var(--orange) 50%, var(--green) 100%);
+  padding:4px 4px 0 4px;
+}
+.mango-card-img::before {
+  content:'';
+  position:absolute;
+  inset:0;
+  background: linear-gradient(180deg,
+    transparent 0%,
+    transparent 50%,
+    rgba(0,0,0,0.55) 100%
+  );
+  z-index:2;
+  pointer-events:none;
+}
+/* Glowing ring on hover */
+.mango-card:hover .mango-card-img::after {
+  content:'';
+  position:absolute;
+  inset:0;
+  box-shadow:inset 0 0 0 4px rgba(253,216,53,0.7);
+  z-index:3;
+  border-radius:8px;
+  pointer-events:none;
+}
+
+.mango-card-img img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+  transition:transform 0.6s ease;
+  border-radius:8px 8px 0 0;
+}
+.mango-card:hover .mango-card-img img { transform:scale(1.1); }
+
+/* Variety name overlay on image */
+.img-overlay-name {
+  position:absolute;
+  bottom:14px;
+  left:14px;
+  right:14px;
+  z-index:4;
+  font-family:'Fredoka One',cursive;
+  font-size:1.4rem;
+  color:#fff;
+  text-shadow:0 2px 8px rgba(0,0,0,0.6);
+  letter-spacing:0.04em;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.img-overlay-origin {
+  position:absolute;
+  top:14px;
+  right:14px;
+  z-index:4;
+  background:rgba(0,0,0,0.45);
+  color:#fff;
+  font-size:0.65rem;
+  font-weight:800;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  padding:5px 12px;
+  border-radius:50px;
+  backdrop-filter:blur(4px);
+}
+
+.cs-badge {
+  position:absolute; top:14px; left:14px; z-index:5;
+  background:var(--yellow); color:var(--green-dark);
+  font-size:0.65rem; font-weight:900;
+  letter-spacing:0.15em; text-transform:uppercase;
+  padding:5px 14px; border-radius:50px;
+  box-shadow:0 2px 10px rgba(0,0,0,0.2);
+  animation:pulse 2.2s infinite;
+}
+.cs-badge.popular { background:var(--orange); color:#fff; }
+@keyframes pulse { 0%,100%{box-shadow:0 0 0 0 rgba(253,216,53,0.6);} 50%{box-shadow:0 0 0 8px rgba(253,216,53,0);} }
+
+.mango-card-body { padding:22px; }
+.mango-name { font-family:'Fredoka One',cursive; font-size:1.5rem; color:var(--green-dark); margin-bottom:8px; }
+.mango-desc { font-size:0.82rem; color:#777; line-height:1.6; margin-bottom:18px; font-weight:600; }
+.mango-pkgs { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px; }
+.pkg-chip {
+  background:var(--yellow-light); color:var(--green-dark);
+  font-size:0.7rem; font-weight:800; border-radius:50px;
+  padding:5px 13px; border:1.5px solid var(--yellow);
+}
+.pkg-chip.gift { background:#fce4ec; border-color:#f48fb1; color:#880e4f; }
+.mango-price { font-size:0.85rem; font-weight:800; color:var(--orange); margin-bottom:16px; letter-spacing:0.05em; }
+.mango-btn {
+  display:block; width:100%; text-align:center;
+  background:var(--green); color:#fff; padding:13px;
+  border-radius:14px; font-weight:800; font-size:0.82rem;
+  letter-spacing:0.1em; text-transform:uppercase; transition:all 0.3s;
+}
+.mango-card:hover .mango-btn { background:var(--orange); }
+
+/* ===== PACKAGING SECTION ===== */
+#packaging { background:#fff; }
+.pkg-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; }
+.pkg-card {
+  background:var(--yellow-light); border-radius:24px; padding:34px 24px;
+  text-align:center; border:2px solid var(--yellow); transition:all 0.35s; position:relative;
+}
+.pkg-card.gift-card { background:#fce4ec; border-color:#f48fb1; }
+.pkg-card:hover { transform:translateY(-8px); box-shadow:0 16px 40px rgba(0,0,0,0.1); }
+.pkg-icon { font-size:3rem; margin-bottom:14px; display:block; }
+.pkg-title { font-family:'Fredoka One',cursive; font-size:1.5rem; color:var(--green-dark); margin-bottom:8px; }
+.pkg-card.gift-card .pkg-title { color:#880e4f; }
+.pkg-sub { font-size:0.82rem; color:#777; line-height:1.6; font-weight:600; margin-bottom:20px; }
+.pkg-btn {
+  display:inline-block; background:var(--green); color:#fff;
+  padding:11px 26px; border-radius:50px; font-weight:800;
+  font-size:0.78rem; letter-spacing:0.08em; text-transform:uppercase; transition:all 0.3s;
+}
+.pkg-card.gift-card .pkg-btn { background:#880e4f; }
+.pkg-btn:hover { opacity:0.85; transform:scale(1.04); }
+
+/* ===== HOW TO ORDER ===== */
+#how {
+  background: linear-gradient(180deg, var(--green-dark) 0%, var(--green) 100%);
+  color:#fff; position:relative; overflow:hidden;
+}
+#how::before {
+  content:''; position:absolute; top:-100px; right:-100px;
+  width:400px; height:400px; background:rgba(253,216,53,0.08); border-radius:50%;
+}
+.how-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:30px; margin-top:50px; }
+.how-card {
+  background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15);
+  border-radius:24px; padding:34px 28px; text-align:center; transition:all 0.35s;
+}
+.how-card:hover { background:rgba(253,216,53,0.12); border-color:var(--yellow); transform:translateY(-6px); }
+.how-step {
+  width:52px; height:52px; background:var(--yellow); border-radius:50%;
+  font-family:'Fredoka One',cursive; font-size:1.5rem; color:var(--green-dark);
+  display:flex; align-items:center; justify-content:center; margin:0 auto 16px;
+}
+.how-icon { font-size:2rem; margin-bottom:12px; display:block; }
+.how-title { font-family:'Fredoka One',cursive; font-size:1.3rem; margin-bottom:10px; }
+.how-desc { font-size:0.83rem; opacity:0.75; line-height:1.6; font-weight:600; }
+
+/* ===== FUN FACTS ===== */
+#facts { background:var(--red-dark); color:#fff; position:relative; overflow:hidden; }
+#facts::after {
+  content:''; position:absolute; bottom:-80px; left:-80px;
+  width:300px; height:300px; background:rgba(253,216,53,0.06); border-radius:50%;
+}
+.facts-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:24px; margin-top:50px; }
+.fact-card {
+  background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.12);
+  border-radius:20px; padding:30px 26px; transition:all 0.35s;
+}
+.fact-card:hover { background:rgba(255,255,255,0.12); transform:translateY(-5px); }
+.fact-emoji { font-size:2.4rem; margin-bottom:14px; display:block; }
+.fact-title { font-family:'Fredoka One',cursive; font-size:1.2rem; color:var(--yellow); margin-bottom:8px; }
+.fact-text { font-size:0.83rem; opacity:0.75; line-height:1.6; font-weight:600; }
+
+/* ===== DELIVERY ===== */
+#delivery { background:var(--yellow-light); }
+.delivery-note {
+  background:#fff; border:2px dashed var(--green); border-radius:24px;
+  padding:36px; display:flex; align-items:flex-start; gap:20px; margin-bottom:36px;
+}
+.delivery-icon { font-size:3rem; flex-shrink:0; }
+.delivery-title { font-family:'Fredoka One',cursive; font-size:1.6rem; color:var(--green-dark); margin-bottom:8px; }
+.delivery-desc { font-size:0.9rem; color:#666; line-height:1.7; font-weight:600; }
+.area-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:14px; }
+.area-chip {
+  background:#fff; border:1.5px solid var(--green-light); border-radius:14px;
+  padding:14px 16px; text-align:center; font-weight:800; font-size:0.82rem;
+  color:var(--green-dark); transition:all 0.25s;
+}
+.area-chip:hover { background:var(--green); color:#fff; border-color:var(--green); }
+
+/* ===== ABOUT ===== */
+#about { background: linear-gradient(135deg, var(--green-dark) 0%, #1B5E20 100%); color:#fff; }
+.about-grid { display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center; }
+.about-img { border-radius:30px; overflow:hidden; box-shadow:0 30px 60px rgba(0,0,0,0.35); }
+.about-img img { width:100%; display:block; }
+.about-card {
+  background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15);
+  border-radius:20px; padding:24px; display:flex; gap:16px; align-items:flex-start;
+  margin-bottom:20px; transition:all 0.3s;
+}
+.about-card:hover { background:rgba(253,216,53,0.1); }
+.about-card-icon {
+  width:48px; height:48px; min-width:48px; background:var(--yellow);
+  border-radius:14px; display:flex; align-items:center; justify-content:center; font-size:1.4rem;
+}
+.about-card-title { font-family:'Fredoka One',cursive; font-size:1.1rem; margin-bottom:5px; }
+.about-card-desc { font-size:0.82rem; opacity:0.7; line-height:1.6; font-weight:600; }
+
+/* ===== CONTACT / FOOTER ===== */
+#contact {
+  background:var(--green-dark); color:#fff; text-align:center;
+  padding:80px 24px 50px; position:relative; overflow:hidden;
+}
+#contact::before {
+  content:''; position:absolute; top:-200px; left:50%; transform:translateX(-50%);
+  width:600px; height:600px;
+  background:radial-gradient(circle, rgba(253,216,53,0.12) 0%, transparent 70%);
+  border-radius:50%;
+}
+.contact-title { font-family:'Fredoka One',cursive; font-size:clamp(2rem,6vw,4rem); margin-bottom:14px; position:relative; }
+.contact-title .orange { color:var(--yellow); }
+.contact-sub { font-size:1rem; opacity:0.65; max-width:500px; margin:0 auto 50px; font-weight:600; line-height:1.7; }
+.contact-cards { display:flex; gap:16px; justify-content:center; flex-wrap:wrap; margin-bottom:40px; position:relative; }
+.con-card {
+  background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15);
+  border-radius:20px; padding:24px 30px; min-width:200px; transition:all 0.3s;
+}
+.con-card:hover { background:var(--yellow); color:var(--green-dark); transform:translateY(-4px); }
+.con-icon { font-size:1.8rem; margin-bottom:8px; display:block; }
+.con-label { font-size:0.7rem; font-weight:800; letter-spacing:0.12em; text-transform:uppercase; opacity:0.6; margin-bottom:5px; }
+.con-card:hover .con-label { opacity:0.7; }
+.con-val { font-weight:800; font-size:0.95rem; }
+.wa-btn {
+  display:inline-flex; align-items:center; gap:12px; background:#25D366; color:#fff;
+  font-weight:800; font-size:1rem; padding:18px 52px; border-radius:50px;
+  box-shadow:0 8px 30px rgba(37,211,102,0.4); transition:all 0.3s; margin-bottom:20px;
+}
+.wa-btn:hover { transform:translateY(-4px); box-shadow:0 16px 50px rgba(37,211,102,0.5); }
+.wa-icon { width:26px; height:26px; fill:#fff; }
+.footer-bottom {
+  border-top:1px solid rgba(255,255,255,0.1); padding-top:30px; margin-top:50px;
+  display:flex; justify-content:space-between; align-items:center;
+  flex-wrap:wrap; gap:12px; font-size:0.78rem; opacity:0.55; font-weight:700; letter-spacing:0.05em;
+}
+.footer-logo { font-family:'Fredoka One',cursive; font-size:1.4rem; opacity:1; color:var(--yellow); }
+
+/* ===== SCROLL ANIMATION ===== */
+.reveal { opacity:0; transform:translateY(40px); transition:all 0.8s cubic-bezier(0.23,1,0.32,1); }
+.reveal.shown { opacity:1; transform:translateY(0); }
+.reveal.d1 { transition-delay:0.1s; }
+.reveal.d2 { transition-delay:0.2s; }
+.reveal.d3 { transition-delay:0.3s; }
+.reveal.d4 { transition-delay:0.4s; }
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1024px) {
+  .mango-grid { grid-template-columns:repeat(auto-fill, minmax(260px,1fr)); gap:22px; }
+}
+@media(max-width:768px){
+  nav .nav-links-wrap { display:none; }
+  .hamburger { display:flex; }
+  .about-grid { grid-template-columns:1fr; }
+  .stat-item { padding:20px; }
+  .delivery-note { flex-direction:column; }
+  .mango-grid { grid-template-columns:repeat(auto-fill, minmax(220px,1fr)); gap:18px; }
+  .mango-card-img { height:190px; }
+}
+@media(max-width:480px) {
+  .mango-grid { grid-template-columns:1fr; gap:18px; }
+  .mango-card-img { height:200px; }
+}
+</style>
+
+</head>
+<body>
+
+<!-- TOP BAR -->
+
+<div class="top-bar">
+  <span>📍 Shop R-19, Block A-2, New Fruit Market, Superhighway Karachi</span>
+  <span>📞 <a href="tel:+923362077711">0336-2077711</a> &nbsp;|&nbsp; <a href="tel:+923178872705">0317-8872705</a></span>
+</div>
+
+<!-- NAV -->
+
+<nav>
+  <div class="nav-logo">
+    <div class="nav-logo-icon">🥭</div>
+    <div class="nav-logo-text">NKC<span>Naeem Khan & Son</span></div>
+  </div>
+  <div class="nav-links-wrap">
+    <a class="nav-link" href="#home">Home</a>
+    <a class="nav-link" href="#mangoes">Mangoes</a>
+    <a class="nav-link" href="#packaging">Packaging</a>
+    <a class="nav-link" href="#how">How To Order</a>
+    <a class="nav-link" href="#delivery">Delivery</a>
+    <a class="nav-link" href="#about">About</a>
+    <a class="nav-btn" href="https://wa.me/923362077711?text=Hi! I want to order mangoes 🥭" target="_blank">Order Now 🥭</a>
+  </div>
+  <div class="hamburger" onclick="document.querySelector('.mobile-menu').classList.add('open')">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+
+<div class="mobile-menu">
+  <span class="mobile-close" onclick="document.querySelector('.mobile-menu').classList.remove('open')">✕</span>
+  <a href="#home" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Home</a>
+  <a href="#mangoes" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Mangoes</a>
+  <a href="#packaging" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Packaging</a>
+  <a href="#how" onclick="document.querySelector('.mobile-menu').classList.remove('open')">How To Order</a>
+  <a href="#delivery" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Delivery</a>
+  <a href="#about" onclick="document.querySelector('.mobile-menu').classList.remove('open')">About Us</a>
+  <a href="https://wa.me/923362077711" target="_blank" style="color:#FDD835;">📱 WhatsApp Order</a>
+</div>
+
+<!-- HERO -->
+
+<section id="home">
+  <div class="hero-badge"><div class="hero-dot"></div> Pakistan's Finest · 2026 Mango Season</div>
+  <h1 class="hero-title">Pakistan's Most <span class="orange">Beloved</span></h1>
+  <p class="hero-sub-title">Mangoes — Direct From The Orchard</p>
+  <p class="hero-desc">Muhammad Naeem Khan & Son brings you the finest, naturally ripened mangoes from Sindh's elite orchards. Zero chemicals. 100% pure sweetness. Delivered across Karachi.</p>
+  <div class="hero-btns">
+    <a href="#mangoes" class="btn-green">🥭 Explore Mangoes</a>
+    <a href="#packaging" class="btn-outline">📦 Packaging Options</a>
+  </div>
+  <img
+    src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Mango_Mangifera_Indica_Fruit_2_edit.jpg/640px-Mango_Mangifera_Indica_Fruit_2_edit.jpg"
+    class="hero-mango-img" alt="Fresh Pakistani Mangoes"
+    onerror="this.src='https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&q=80&w=700'"
+  >
+  <svg style="position:absolute;bottom:0;left:0;right:0;" viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#2E7D32"/></svg>
+</section>
+
+<!-- STATS BAR -->
+
+<div class="stats-bar">
+  <div class="stat-item reveal"><div class="stat-num">15+</div><div class="stat-label">Years of Trust</div></div>
+  <div class="stat-item reveal d1"><div class="stat-num">10</div><div class="stat-label">Mango Varieties</div></div>
+  <div class="stat-item reveal d2"><div class="stat-num">100%</div><div class="stat-label">Natural Ripened</div></div>
+  <div class="stat-item reveal d3"><div class="stat-num">500+</div><div class="stat-label">Happy Families</div></div>
+</div>
+
+<!-- MARQUEE -->
+
+<div class="marquee-wrap">
+  <div class="marquee-inner">
+    <span>🥭 Sindhri</span><span class="dot">·</span>
+    <span>Chaunsa</span><span class="dot">·</span>
+    <span>Langra</span><span class="dot">·</span>
+    <span>Anwar Ratol</span><span class="dot">·</span>
+    <span>Dussehri</span><span class="dot">·</span>
+    <span>Fajri</span><span class="dot">·</span>
+    <span>Sonaro</span><span class="dot">·</span>
+    <span>Malda</span><span class="dot">·</span>
+    <span>Neelum</span><span class="dot">·</span>
+    <span>Saroli</span><span class="dot">·</span>
+    <span>🌿 Zero Chemicals</span><span class="dot">·</span>
+    <span>Direct From Sindh Orchards</span><span class="dot">·</span>
+    <span>WhatsApp Orders Available</span><span class="dot">·</span>
+    <span>🥭 Sindhri</span><span class="dot">·</span>
+    <span>Chaunsa</span><span class="dot">·</span>
+    <span>Langra</span><span class="dot">·</span>
+    <span>Anwar Ratol</span><span class="dot">·</span>
+    <span>Dussehri</span><span class="dot">·</span>
+    <span>Fajri</span><span class="dot">·</span>
+    <span>Sonaro</span><span class="dot">·</span>
+    <span>Malda</span><span class="dot">·</span>
+    <span>Neelum</span><span class="dot">·</span>
+    <span>Saroli</span><span class="dot">·</span>
+    <span>🌿 Zero Chemicals</span><span class="dot">·</span>
+    <span>Direct From Sindh Orchards</span><span class="dot">·</span>
+    <span>WhatsApp Orders Available</span><span class="dot">·</span>
+  </div>
+</div>
+
+<!-- MANGOES SECTION -->
+
+<section id="mangoes" class="section">
+  <div class="section-inner">
+    <div class="eyebrow reveal">Our Collection</div>
+    <h2 class="sec-title reveal">10 Famous <span class="orange">Pakistani Mangoes</span></h2>
+    <p class="sec-desc reveal">Each variety is handpicked, naturally ripened, and packed with the sweetness Sindh is known for. Prices will be announced soon — pre-reserve now!</p>
+
+
+<div class="mango-grid">
+
+  <!-- 1. Sindhri -->
+  <div class="mango-card reveal d1">
+    <div class="mango-card-img">
+      <img
+        src="https://images.unsplash.com/photo-1543158181-e6f9f6712055?auto=format&fit=crop&w=600&q=80"
+        alt="Sindhri Mango — Pakistan's King of Mangoes"
+      >
+      <div class="img-overlay-origin">📍 Sindh</div>
+      <div class="img-overlay-name">🥭 Sindhri</div>
+      <div class="cs-badge popular">Most Popular</div>
+    </div>
+    <div class="mango-card-body">
+      <div class="mango-name">Sindhri</div>
+      <div class="mango-desc">The "King of Mangoes." Long, golden-yellow, with rich honeyed flavor and buttery texture. Pakistan's most famous export mango.</div>
+      <div class="mango-pkgs">
+        <span class="pkg-chip">2–3 KG</span><span class="pkg-chip">5 KG</span>
+        <span class="pkg-chip">10 KG</span><span class="pkg-chip gift">🎁 Gift Box</span>
+      </div>
+      <div class="mango-price">💛 Price — Coming Soon</div>
+      <a href="https://wa.me/923362077711?text=Hi! I want to pre-reserve Sindhri Mangoes 🥭" target="_blank" class="mango-btn">Pre-Reserve on WhatsApp</a>
+    </div>
+  </div>
+
+  <!-- 2. Chaunsa -->
+  <div class="mango-card reveal d2">
+    <div class="mango-card-img">
+      <img
+        src="https://images.unsplash.com/photo-1519096845289-95806ee03a1a?auto=format&fit=crop&w=600&q=80"
+        alt="Chaunsa Mango"
+      >
+      <div class="img-overlay-origin">📍 Multan</div>
+      <div class="img-overlay-name">🥭 Chaunsa</div>
+      <div class="cs-badge">Coming Soon</div>
+    </div>
+    <div class="mango-card-body">
+      <div class="mango-name">Chaunsa</div>
+      <div class="mango-desc">Exceptionally sweet with a distinct floral aroma. Fiber-free pulp and thin skin make it a summer favorite across Pakistan.</div>
+      <div class="mango-pkgs">
+        <span class="pkg-chip">2–3 KG</span><span class="pkg-chip">5 KG</span>
+        <span class="pkg-chip">10 KG</span><span class="pkg-chip gift">🎁 Gift Box</span>
+      </div>
+      <div class="mango-price">💛 Price — Coming Soon</div>
+      <a href="https://wa.me/923362077711?text=Hi! I want to pre-reserve Chaunsa Mangoes 🥭" target="_blank" class="mango-btn">Pre-Reserve on WhatsApp</a>
+    </div>
+  </div>
+
+  <!-- 3. Langra -->
+  <div class="mango-card reveal d1">
+    <div class="mango-card-img">
+      <img
+        src="https://images.unsplash.com/photo-1591073113125-e46713c829ed?auto=format&fit=crop&w=600&q=80"
+        alt="Langra Mango"
+      >
+      <div class="img-overlay-origin">📍 Sindh & Punjab</div>
+      <div class="img-overlay-name">🥭 Langra</div>
+      <div class="cs-badge">Coming Soon</div>
+    </div>
+    <div class="mango-card-body">
+      <div class="mango-name">Langra</div>
+      <div class="mango-desc">Green even when ripe with a tangy-sweet flavor. Excellent for juices and desserts. A classic summer delight.</div>
+      <div class="mango-pkgs">
+        <span class="pkg-chip">2–3 KG</span><span class="pkg-chip">5 KG</span>
+        <span class="pkg-chip">10 KG</span><span class="pkg-chip gift">🎁 Gift Box</span>
+      </div>
+      <div class="mango-price">💛 Price — Coming Soon</div>
+      <a href="https://wa.me/923362077711?text=Hi! I want to pre-reserve Langra Mangoes 🥭" target="_blank" class="mango-btn">Pre-Reserve on WhatsApp</a>
+    </div>
+  </div>
+
+  <!-- 4. Anwar Ratol -->
+  <div class="mango-card reveal d2">
+    <div class="mango-card-img">
+      <img
+        src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?auto=format&fit=crop&w=600&q=80"
+        alt="Anwar Ratol Mango"
+      >
+      <div class="img-overlay-origin">📍 Rahim Yar Khan</div>
+      <div class="img-overlay-name">🥭 Anwar Ratol</div>
+      <div class="cs-badge popular">Top Choice</div>
+    </div>
+    <div class="mango-card-body">
+      <div class="mango-name">Anwar Ratol</div>
+      <div class="mango-desc">Small but incredibly sweet and aromatic. Known as "nature's candy" — once you taste it, you'll never forget it.</div>
+      <div class="mango-pkgs">
+        <span class="pkg-chip">2–3 KG</span><span class="pkg-chip">5 KG</span>
+        <span class="pkg-chip">10 KG</span><span class="pkg-chip gift">🎁 Gift Box</span>
+      </div>
+      <div class="mango-price">💛 Price — Coming Soon</div>
+      <a href="https://wa.me/923362077711?text=Hi! I want to pre-reserve Anwar Ratol Mangoes 🥭" target="_blank" class="mango-btn">Pre-Reserve on WhatsApp</a>
+    </div>
+  </div>
+
+  <!-- 5. Dussehri -->
+  <div class="mango-card reveal d1">
+    <div class="mango-card-img">
+      <img
+        src="https://images.unsplash.com/photo-1587049352846-4a222e784d39?auto=format&fit=crop&w=600&q=80"
+        alt="Dussehri Mango"
+      >
+      <div class="img-overlay-origin">📍 Punjab</div>
+      <div class="img-overlay-name">🥭 Dussehri</div>
+      <div class="cs-badge">Coming Soon</div>
+    </div>
+    <div class="mango-card-body">
+      <div class="mango-name">Dussehri</div>
+      <div class="mango-desc">Long and slender with a rich, sweet taste and mild aroma. Perfect for slicing and eating fresh — a family favorite.</div>
+      <div class="mango-pkgs">
+        <span class="pkg-chip">2–3 KG</span><span class="pkg-chip">5 KG</span>
+        <span class="pkg-chip">10 KG</span><span class="pkg-chip gift">🎁 Gift Box</span>
+      </div>
+      <div class="mango-price">💛 Price — Coming Soon</div>
+      <a href="https://wa.me/923362077711?text=Hi! I want to pre-reserve Dussehri Mangoes 🥭" target="_blank" class="mango-btn">Pre-Reserve on WhatsApp</a>
+    </div>
+  </div>
+
+  <!-- 6. Fajri -->
+  <div class="mango-card reveal d2">
+    <div class="mango-card-img">
+      <img
+        src="https://images.unsplash.com/photo-1519096845289-95806ee03a1a?auto=format&fit=crop&w=600&q=80"
+        alt="Fajri Mango"
+      >
+      <div class="img-overlay-origin">📍 Sindh</div>
+      <div class="img-overlay-name">🥭 Fajri</div>
+      <div class="cs-badge">Coming Soon</div>
+    </div>
+    <div class="mango-card-body">
+      <div class="mango-name">Fajri</div>
+      <div class="mango-desc">A late-season variety with a large size and mild, sweet flavor. Excellent for juices, shakes and bulk orders.</div>
+      <div class="mango-pkgs">
+        <span class="pkg-chip">2–3 KG</span><span class="pkg-chip">5 KG</span>
+        <span class="pkg-chip">10 KG</span><span class="pkg-chip gift">🎁 Gift Box</span>
+      </div>
+      <div class="mango-price">💛 Price — Coming Soon</div>
+      <a href="https://wa.me/923362077711?text=Hi! I want to pre-reserve Fajri Mangoes 🥭" target="_blank" class="mango-btn">Pre-Reserve on WhatsApp</a>
+    </div>
+  </div>
+
+  <!-- 7. Sonaro -->
+  <div class="mango-card reveal d1">
+    <div class="mango-card-img">
+      <img
+        src="https://images.unsplash.com/photo-1543158181-e6f9f6712055?auto=format&fit=crop&w=600&q=80"
+        alt="Sonaro Mango"
+      >
+      <div class="img-overlay-origin">📍 Sindh</div>
+      <div class="img-overlay-name">🥭 Sonaro</div>
+      <div class="cs-badge">Coming Soon</div>
+    </div>
+    <div class="mango-card-body">
+      <div class="mango-name">Sonaro</div>
+      <div class="mango-desc">Golden colored with a sweet, slightly tangy taste. Known for its beautiful color and strong tropical aroma.</div>
+      <div class="mango-pkgs">
+        <span class="pkg-chip">2–3 KG</span><span class="pkg-chip">5 KG</span>
+        <span class="pkg-chip">10 KG</span><span class="pkg-chip gift">🎁 Gift Box</span>
+      </div>
+      <div class="mango-price">💛 Price — Coming Soon</div>
+      <a href="https://wa.me/923362077711?text=Hi! I want to pre-reserve Sonaro Mangoes 🥭" target="_blank" class="mango-btn">Pre-Reserve on WhatsApp</a>
+    </div>
+  </div>
+
+  <!-- 8. Malda -->
+  <div class="mango-card reveal d2">
+    <div class="mango-card-img">
+      <img
+        src="https://images.unsplash.com/photo-1591073113125-e46713c829ed?auto=format&fit=crop&w=600&q=80"
+        alt="Malda Mango"
+      >
+      <div class="img-overlay-origin">📍 Sindh & Punjab</div>
+      <div class="img-overlay-name">🥭 Malda</div>
+      <div class="cs-badge">Coming Soon</div>
+    </div>
+    <div class="mango-card-body">
+      <div class="mango-name">Malda</div>
+      <div class="mango-desc">A round, medium-sized mango with a deep orange flesh. Very sweet with a rich, creamy texture — perfect for desserts.</div>
+      <div class="mango-pkgs">
+        <span class="pkg-chip">2–3 KG</span><span class="pkg-chip">5 KG</span>
+        <span class="pkg-chip">10 KG</span><span class="pkg-chip gift">🎁 Gift Box</span>
+      </div>
+      <div class="mango-price">💛 Price — Coming Soon</div>
+      <a href="https://wa.me/923362077711?text=Hi! I want to pre-reserve Malda Mangoes 🥭" target="_blank" class="mango-btn">Pre-Reserve on WhatsApp</a>
+    </div>
+  </div>
+
+  <!-- 9. Neelum -->
+  <div class="mango-card reveal d1">
+    <div class="mango-card-img">
+      <img
+        src="https://images.unsplash.com/photo-1546548970-71785318a17b?auto=format&fit=crop&w=600&q=80"
+        alt="Neelum Mango"
+      >
+      <div class="img-overlay-origin">📍 Sindh</div>
+      <div class="img-overlay-name">🥭 Neelum</div>
+      <div class="cs-badge">Coming Soon</div>
+    </div>
+    <div class="mango-card-body">
+      <div class="mango-name">Neelum</div>
+      <div class="mango-desc">A late-season mango with a beautiful reddish-yellow skin. Known for its sweet, fragrant flavor and long shelf life.</div>
+      <div class="mango-pkgs">
+        <span class="pkg-chip">2–3 KG</span><span class="pkg-chip">5 KG</span>
+        <span class="pkg-chip">10 KG</span><span class="pkg-chip gift">🎁 Gift Box</span>
+      </div>
+      <div class="mango-price">💛 Price — Coming Soon</div>
+      <a href="https://wa.me/923362077711?text=Hi! I want to pre-reserve Neelum Mangoes 🥭" target="_blank" class="mango-btn">Pre-Reserve on WhatsApp</a>
+    </div>
+  </div>
+
+  <!-- 10. Saroli -->
+  <div class="mango-card reveal d2">
+    <div class="mango-card-img">
+      <img
+        src="https://images.unsplash.com/photo-1519996529931-28324d5a630e?auto=format&fit=crop&w=600&q=80"
+        alt="Saroli Mango"
+      >
+      <div class="img-overlay-origin">📍 Punjab</div>
+      <div class="img-overlay-name">🥭 Saroli</div>
+      <div class="cs-badge">Coming Soon</div>
+    </div>
+    <div class="mango-card-body">
+      <div class="mango-name">Saroli</div>
+      <div class="mango-desc">Small, round, and extremely sweet. Popular in local markets for its juicy pulp and refreshing taste on hot summer days.</div>
+      <div class="mango-pkgs">
+        <span class="pkg-chip">2–3 KG</span><span class="pkg-chip">5 KG</span>
+        <span class="pkg-chip">10 KG</span><span class="pkg-chip gift">🎁 Gift Box</span>
+      </div>
+      <div class="mango-price">💛 Price — Coming Soon</div>
+      <a href="https://wa.me/923362077711?text=Hi! I want to pre-reserve Saroli Mangoes 🥭" target="_blank" class="mango-btn">Pre-Reserve on WhatsApp</a>
+    </div>
+  </div>
+
+</div>
+
+
+  </div>
+</section>
+
+<!-- PACKAGING SECTION -->
+
+<section id="packaging" class="section">
+  <div class="section-inner">
+    <div class="eyebrow reveal">Packaging Options</div>
+    <h2 class="sec-title reveal">Choose Your <span class="orange">Perfect Package</span></h2>
+    <p class="sec-desc reveal">We offer flexible packaging for every need — from a small personal box to a large corporate gift. Delivery charges will be discussed on WhatsApp based on your area.</p>
+    <div class="pkg-grid">
+      <div class="pkg-card reveal d1">
+        <span class="pkg-icon">📦</span>
+        <div class="pkg-title">Starter Box</div>
+        <div class="pkg-sub">2–3 KG — Perfect for a single person or small tasting. Ideal for first-time buyers who want to try our quality.</div>
+        <a href="https://wa.me/923362077711?text=Hi! I want to order the 2-3KG Starter Box 🥭" target="_blank" class="pkg-btn">Order on WhatsApp</a>
+      </div>
+      <div class="pkg-card reveal d2">
+        <span class="pkg-icon">📫</span>
+        <div class="pkg-title">Family Box</div>
+        <div class="pkg-sub">5 KG — Great for a family. Enjoy the full sweetness of Pakistan's finest mangoes all week long.</div>
+        <a href="https://wa.me/923362077711?text=Hi! I want to order the 5KG Family Box 🥭" target="_blank" class="pkg-btn">Order on WhatsApp</a>
+      </div>
+      <div class="pkg-card reveal d3">
+        <span class="pkg-icon">📪</span>
+        <div class="pkg-title">Large Box</div>
+        <div class="pkg-sub">10 KG — For big families or those who simply can't get enough! Best value for your money.</div>
+        <a href="https://wa.me/923362077711?text=Hi! I want to order the 10KG Large Box 🥭" target="_blank" class="pkg-btn">Order on WhatsApp</a>
+      </div>
+      <div class="pkg-card gift-card reveal d1">
+        <span class="pkg-icon">🎁</span>
+        <div class="pkg-title">Gift Packaging</div>
+        <div class="pkg-sub">Beautiful premium gift box — perfect for Eid, weddings, birthdays or any celebration. Surprise your loved ones!</div>
+        <a href="https://wa.me/923362077711?text=Hi! I want to order a Gift Box of Mangoes 🎁🥭" target="_blank" class="pkg-btn">Order on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO ORDER -->
+
+<section id="how" class="section">
+  <div class="section-inner">
+    <div class="eyebrow reveal" style="color:var(--yellow);">Simple & Easy</div>
+    <h2 class="sec-title reveal" style="color:#fff;">How To <span style="color:var(--yellow);">Order</span></h2>
+    <p class="sec-desc reveal" style="color:rgba(255,255,255,0.65);">Ordering fresh mangoes from us is super easy. Just follow these simple steps!</p>
+    <div class="how-grid">
+      <div class="how-card reveal d1">
+        <div class="how-step">1</div>
+        <span class="how-icon">🥭</span>
+        <div class="how-title">Pick Your Mango</div>
+        <div class="how-desc">Browse our 10 mango varieties above and pick the one you love. Not sure? We'll help you choose!</div>
+      </div>
+      <div class="how-card reveal d2">
+        <div class="how-step">2</div>
+        <span class="how-icon">📦</span>
+        <div class="how-title">Choose Package Size</div>
+        <div class="how-desc">Select from 2–3 KG, 5 KG, 10 KG, or a special Gift Box. Each size is available for every variety.</div>
+      </div>
+      <div class="how-card reveal d3">
+        <div class="how-step">3</div>
+        <span class="how-icon">💬</span>
+        <div class="how-title">WhatsApp Us</div>
+        <div class="how-desc">Click any "Order" button or message us directly on WhatsApp. Tell us your variety, size and area.</div>
+      </div>
+      <div class="how-card reveal d4">
+        <div class="how-step">4</div>
+        <span class="how-icon">🚚</span>
+        <div class="how-title">We Deliver!</div>
+        <div class="how-desc">We'll confirm your delivery charge based on your Karachi area and deliver fresh mangoes to your door!</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FUN FACTS -->
+
+<section id="facts" class="section">
+  <div class="section-inner">
+    <div class="eyebrow reveal" style="color:var(--yellow);">Did You Know?</div>
+    <h2 class="sec-title reveal" style="color:#fff;">Mango <span style="color:var(--yellow);">Fun Facts</span></h2>
+    <p class="sec-desc reveal" style="color:rgba(255,255,255,0.6);">Mangoes are more than just Pakistan's favorite fruit — they are a symbol of culture, love, and summer joy!</p>
+    <div class="facts-grid">
+      <div class="fact-card reveal d1">
+        <span class="fact-emoji">👑</span>
+        <div class="fact-title">The National Fruit</div>
+        <div class="fact-text">The mango is the national fruit of Pakistan. It has been grown in this region for over 4,000 years and is deeply rooted in our culture.</div>
+      </div>
+      <div class="fact-card reveal d2">
+        <span class="fact-emoji">🌍</span>
+        <div class="fact-title">World-Famous Sindhri</div>
+        <div class="fact-text">Pakistan's Sindhri mango is famous worldwide and is exported to over 20 countries. It is considered one of the world's best mangoes!</div>
+      </div>
+      <div class="fact-card reveal d3">
+        <span class="fact-emoji">💪</span>
+        <div class="fact-title">Super Nutritious</div>
+        <div class="fact-text">Mangoes are packed with Vitamin C, Vitamin A, fiber, and antioxidants. One mango provides 100% of your daily Vitamin C needs!</div>
+      </div>
+      <div class="fact-card reveal d1">
+        <span class="fact-emoji">🌿</span>
+        <div class="fact-title">Natural Ripening</div>
+        <div class="fact-text">We use only natural ripening methods — no carbide, no chemicals. Our mangoes are ripened the way nature intended, for maximum sweetness.</div>
+      </div>
+      <div class="fact-card reveal d2">
+        <span class="fact-emoji">☀️</span>
+        <div class="fact-title">Summer Season</div>
+        <div class="fact-text">Pakistani mango season runs from May to September. Each variety has its own peak time — Sindhri peaks in May–June, Chaunsa in July–August.</div>
+      </div>
+      <div class="fact-card reveal d3">
+        <span class="fact-emoji">🏆</span>
+        <div class="fact-title">500+ Varieties</div>
+        <div class="fact-text">Pakistan has over 500 varieties of mangoes! We bring you the 10 most famous and loved ones, sourced directly from the best orchards.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DELIVERY SECTION -->
+
+<section id="delivery" class="section">
+  <div class="section-inner">
+    <div class="eyebrow reveal">Delivery Info</div>
+    <h2 class="sec-title reveal">We Deliver Across <span class="orange">Karachi</span></h2>
+    <p class="sec-desc reveal">We deliver to all major areas of Karachi. Delivery charges are based on your location and will be discussed via WhatsApp after you place your order.</p>
+    <div class="delivery-note reveal">
+      <div class="delivery-icon">🚚</div>
+      <div>
+        <div class="delivery-title">How Delivery Works</div>
+        <div class="delivery-desc">Place your order via WhatsApp. Tell us your area and complete address. We will confirm your delivery charge and estimated delivery time. Fresh mangoes delivered straight to your door — it's that simple! For bulk or corporate orders, we offer special delivery arrangements.</div>
+      </div>
+    </div>
+    <div class="area-grid">
+      <div class="area-chip reveal d1">DHA</div>
+      <div class="area-chip reveal d2">Clifton</div>
+      <div class="area-chip reveal d3">Gulshan-e-Iqbal</div>
+      <div class="area-chip reveal d1">North Nazimabad</div>
+      <div class="area-chip reveal d2">PECHS</div>
+      <div class="area-chip reveal d3">Saddar</div>
+      <div class="area-chip reveal d1">Malir</div>
+      <div class="area-chip reveal d2">Korangi</div>
+      <div class="area-chip reveal d3">Landhi</div>
+      <div class="area-chip reveal d1">Shah Faisal</div>
+      <div class="area-chip reveal d2">Nazimabad</div>
+      <div class="area-chip reveal d3">Federal B Area</div>
+      <div class="area-chip reveal d1">Orangi Town</div>
+      <div class="area-chip reveal d2">Lyari</div>
+      <div class="area-chip reveal d3">& More Areas →</div>
+    </div>
+    <div style="margin-top:36px; text-align:center;">
+      <a href="https://wa.me/923362077711?text=Hi! I want to ask about delivery to my area 🚚" target="_blank" class="btn-green" style="display:inline-flex;align-items:center;gap:10px;">💬 Ask About Your Area</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+
+<section id="about" class="section">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div>
+        <div class="eyebrow reveal" style="color:var(--yellow);">Our Story</div>
+        <h2 class="sec-title reveal" style="color:#fff;">A Legacy of <span style="color:var(--yellow);">Trust & Sweetness</span></h2>
+        <p class="sec-desc reveal" style="color:rgba(255,255,255,0.65);">For over 15 years, Muhammad Naeem Khan & Son have been the most trusted name for premium mangoes in Karachi's New Fruit Market.</p>
+        <div class="about-card reveal d1">
+          <div class="about-card-icon">🏪</div>
+          <div>
+            <div class="about-card-title">New Fruit Market, Karachi</div>
+            <div class="about-card-desc">Located at Shop R-19, Block A-2, Superhighway Karachi. We are a direct source — no middlemen, no markup chains. Pure farm to you.</div>
+          </div>
+        </div>
+        <div class="about-card reveal d2">
+          <div class="about-card-icon">🌿</div>
+          <div>
+            <div class="about-card-title">Zero Chemical Guarantee</div>
+            <div class="about-card-desc">We guarantee 100% naturally ripened mangoes. No carbide, no artificial ripening agents — ever. Your family's health comes first.</div>
+          </div>
+        </div>
+        <div class="about-card reveal d3">
+          <div class="about-card-icon">🤝</div>
+          <div>
+            <div class="about-card-title">Fruit Commission Agents</div>
+            <div class="about-card-desc">We are professional fruit commission agents and general order suppliers. We connect the best Sindh orchards directly to your home.</div>
+          </div>
+        </div>
+        <div class="about-card reveal d1">
+          <div class="about-card-icon">📞</div>
+          <div>
+            <div class="about-card-title">Always Here For You</div>
+            <div class="about-card-desc">Call or WhatsApp us anytime: <strong>0336-2077711</strong> or <strong>0317-8872705</strong>. We respond quickly and are happy to help!</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-img reveal">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Mango_Mangifera_Indica_Fruit_2_edit.jpg/640px-Mango_Mangifera_Indica_Fruit_2_edit.jpg" alt="About Bismillah Fruit Company">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / FOOTER -->
+
+<footer id="contact">
+  <h2 class="contact-title reveal">Ready For The <span class="orange">Gold Harvest?</span></h2>
+  <p class="contact-sub reveal">Pre-reserve your mangoes now or contact us for custom orders, bulk pricing and delivery information.</p>
+  <div class="contact-cards reveal">
+    <a href="tel:+923362077711" class="con-card">
+      <span class="con-icon">📞</span>
+      <div class="con-label">Call / WhatsApp</div>
+      <div class="con-val">0336-2077711</div>
+    </a>
+    <a href="tel:+923178872705" class="con-card">
+      <span class="con-icon">📞</span>
+      <div class="con-label">Call / WhatsApp</div>
+      <div class="con-val">0317-8872705</div>
+    </a>
+    <div class="con-card">
+      <span class="con-icon">📍</span>
+      <div class="con-label">Our Location</div>
+      <div class="con-val">Shop R-19, Block A-2, New Fruit Market, Superhighway Karachi</div>
+    </div>
+  </div>
+  <a href="https://wa.me/923362077711?text=Hello! I want to order mangoes from Naeem Khan %26 Son 🥭" target="_blank" class="wa-btn reveal">
+    <svg class="wa-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    Order on WhatsApp Now
+  </a>
+  <div class="footer-bottom">
+    <div class="footer-logo">NKC 🥭</div>
+    <div>Muhammad Naeem Khan & Son — Bismillah Fruit Company</div>
+    <div>Shop R-19, Block A-2, New Fruit Market, Superhighway Karachi</div>
+  </div>
+</footer>
+
+<script>
+// Scroll Reveal
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('shown'); });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+</script>
+
+</body>
+</html>
